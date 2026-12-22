@@ -123,3 +123,13 @@
 龙猫云 · 龙猫云机场 · 龙猫云套餐 · 龙猫云价格 · 龙猫云注册 · 龙猫云入口 · 龙猫云月付 · 龙猫云年付 · 机场推荐2026 · 机场套餐对比 · 机场购买指南 · 代理订阅选择 · 机场流量选择 · 机场客户端 · 机场使用限制
 
 </details>
+
+---
+
+## 同账号延伸阅读
+
+结合套餐规模、预算和使用场景，可继续对照同账号整理的三条机场选购指南：
+
+- [秒连云](https://github.com/WoodwardChamp/miaolianyun-jichang)：适合将日常主力选择与大流量需求分开比较。
+- [MESL](https://github.com/WoodwardChamp/46-mesl-jichang)：适合重点对比高阶套餐与多设备使用需求。
+- [三毛机场 2.0](https://github.com/WoodwardChamp/sanmao-jichang)：适合优先查看较低门槛的轻量套餐。
